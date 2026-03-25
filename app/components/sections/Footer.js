@@ -42,6 +42,13 @@ export default function Footer() {
     { icon: "📍", label: "صعيد مصر - قريباً", type: "location" },
   ];
 
+  const servicesLinks = [
+    { label: "توصيل سريع 24/7", href: "#services" },
+    { label: "استشارات صيدلانية", href: "#services" },
+    { label: "أدوية موثوقة", href: "#services" },
+    { label: "خدمة عملاء ممتازة", href: "#services" },
+  ];
+
   const containerVariants = {
     initial: { opacity: 0 },
     whileInView: { opacity: 1 },
@@ -56,7 +63,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative w-full bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white py-16 overflow-hidden">
+    <footer className="relative w-full bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white py-20 overflow-hidden">
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
@@ -77,34 +84,35 @@ export default function Footer() {
         />
       </div>
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Main Footer Content */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        {/* Main Footer Content - Enhanced Grid */}
         <motion.div
           variants={containerVariants}
           initial="initial"
           whileInView="whileInView"
           viewport={{ once: true, margin: "0px 0px -100px 0px" }}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-12 pb-12 border-b border-slate-700/50"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-12 pb-12 border-b border-slate-700/50"
         >
-          {/* Brand Section */}
+          {/* Brand Section - Enhanced */}
           <motion.div
             variants={itemVariants}
-            className="md:text-right space-y-6"
+            className="lg:col-span-1 space-y-6"
           >
             <div>
               <motion.h3
-                className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-blue-400 via-emerald-400 to-blue-400 bg-clip-text text-transparent mb-3 text-center"
+                className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-blue-400 via-emerald-400 to-blue-400 bg-clip-text text-transparent mb-3"
                 whileHover={{ scale: 1.05 }}
               >
                 صيدليات دلتا
               </motion.h3>
-              <p className="text-slate-400 text-lg leading-relaxed text-center">
-                رعاية صحية أقرب لك في صعيد مصر
+              <p className="text-slate-400 text-sm leading-relaxed">
+                رعاية صحية أقرب لك في صعيد مصر. نقدم أدوية أصلية وخدمات صيدلانية
+                متميزة مع التزام كامل بمعايير الجودة والسلامة.
               </p>
             </div>
 
             {/* Social Links with Enhanced Style */}
-            <div className="flex gap-4 justify-center pt-2">
+            <div className="flex gap-4 pt-2">
               {socialLinks.map((link, index) => (
                 <motion.a
                   key={index}
@@ -130,8 +138,8 @@ export default function Footer() {
           </motion.div>
 
           {/* Quick Links Section */}
-          <motion.div variants={itemVariants} className="text-center space-y-6">
-            <h4 className="text-xl font-bold text-white relative inline-block">
+          <motion.div variants={itemVariants} className="space-y-6">
+            <h4 className="text-lg font-bold text-white relative inline-block">
               روابط سريعة
               <motion.div
                 className="absolute -bottom-2 left-0 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 rounded-full"
@@ -145,15 +153,40 @@ export default function Footer() {
                   <motion.a
                     href={link.href}
                     whileHover={{ x: -6, color: "#ffffff" }}
-                    className="text-slate-400 hover:text-white transition-colors flex items-center justify-center gap-2 group"
+                    className="text-slate-400 hover:text-white transition-colors flex items-center gap-2 group"
                   >
-                    <span>{link.label}</span>
-                    <motion.span
-                      className="text-slate-600 group-hover:text-emerald-400 transition-colors"
-                      whileHover={{ x: -2 }}
-                    >
+                    <span className="text-emerald-400 group-hover:text-white transition-colors">
                       ←
-                    </motion.span>
+                    </span>
+                    <span>{link.label}</span>
+                  </motion.a>
+                </motion.li>
+              ))}
+            </ul>
+          </motion.div>
+
+          {/* Services Links Section - New */}
+          <motion.div variants={itemVariants} className="space-y-6">
+            <h4 className="text-lg font-bold text-white relative inline-block">
+              خدماتنا
+              <motion.div
+                className="absolute -bottom-2 left-0 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 rounded-full"
+                layoutId="underline-services"
+                style={{ width: "100%" }}
+              />
+            </h4>
+            <ul className="space-y-3 pt-2">
+              {servicesLinks.map((link, index) => (
+                <motion.li key={index} variants={itemVariants}>
+                  <motion.a
+                    href={link.href}
+                    whileHover={{ x: -6, color: "#ffffff" }}
+                    className="text-slate-400 hover:text-white transition-colors flex items-center gap-2 group"
+                  >
+                    <span className="text-emerald-400 group-hover:text-white transition-colors">
+                      ✓
+                    </span>
+                    <span>{link.label}</span>
                   </motion.a>
                 </motion.li>
               ))}
@@ -161,15 +194,12 @@ export default function Footer() {
           </motion.div>
 
           {/* Contact Info Section */}
-          <motion.div
-            variants={itemVariants}
-            className="md:text-right space-y-6"
-          >
-            <h4 className="text-xl font-bold text-white relative inline-block">
+          <motion.div variants={itemVariants} className="space-y-6">
+            <h4 className="text-lg font-bold text-white relative inline-block">
               معلومات التواصل
               <motion.div
                 className="absolute -bottom-2 left-0 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 rounded-full"
-                layoutId="underline-2"
+                layoutId="underline-contact"
                 style={{ width: "100%" }}
               />
             </h4>
@@ -178,56 +208,21 @@ export default function Footer() {
                 <motion.div
                   key={index}
                   variants={itemVariants}
-                  className="flex items-center justify-end gap-3 group cursor-pointer"
+                  className="flex items-start gap-3 group cursor-pointer"
                   whileHover={{ x: -4 }}
                 >
-                  <span className="text-slate-400 group-hover:text-white transition-colors flex-1">
-                    {info.label}
-                  </span>
                   <motion.span
-                    className="text-2xl group-hover:scale-110 transition-transform"
+                    className="text-2xl group-hover:scale-110 transition-transform flex-shrink-0"
                     whileHover={{ rotate: 10 }}
                   >
                     {info.icon}
                   </motion.span>
+                  <span className="text-slate-400 group-hover:text-white transition-colors text-sm">
+                    {info.label}
+                  </span>
                 </motion.div>
               ))}
             </div>
-          </motion.div>
-        </motion.div>
-
-        {/* Bottom Footer */}
-        <motion.div
-          variants={containerVariants}
-          initial="initial"
-          whileInView="whileInView"
-          viewport={{ once: true, margin: "0px 0px -100px 0px" }}
-          className="flex flex-col md:flex-row justify-between items-center gap-6 mb-8"
-        >
-          <motion.p
-            variants={itemVariants}
-            className="text-slate-400 text-sm md:text-base hover:text-slate-300 transition-colors"
-          >
-            جميع الحقوق محفوظة © {currentYear}{" "}
-            <span className="text-transparent bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text">
-              صيدليات دلتا مصر
-            </span>
-          </motion.p>
-          <motion.div variants={itemVariants} className="flex gap-8">
-            <motion.a
-              href="#"
-              whileHover={{ y: -2, color: "#60a5fa" }}
-              className="text-slate-400 hover:text-blue-400 transition-colors text-sm"
-            >
-              سياسة الخصوصية
-            </motion.a>
-            <motion.a
-              href="#"
-              whileHover={{ y: -2, color: "#60a5fa" }}
-              className="text-slate-400 hover:text-blue-400 transition-colors text-sm"
-            >
-              شروط الاستخدام
-            </motion.a>
           </motion.div>
         </motion.div>
 
@@ -238,7 +233,7 @@ export default function Footer() {
           whileInView="whileInView"
           viewport={{ once: true, margin: "0px 0px -100px 0px" }}
           whileHover={{ y: -4 }}
-          className="p-6 bg-gradient-to-r from-blue-900/50 via-blue-800/30 to-blue-900/50 rounded-xl text-center backdrop-blur-sm border border-blue-700/30 shadow-lg shadow-blue-500/10 hover:shadow-blue-500/20 transition-shadow"
+          className="p-6 bg-gradient-to-r from-blue-900/50 via-blue-800/30 to-blue-900/50 rounded-xl text-center backdrop-blur-sm border border-blue-700/30 shadow-lg shadow-blue-500/10 hover:shadow-blue-500/20 transition-shadow mb-12"
         >
           <motion.div
             animate={{ scale: [1, 1.2, 1] }}
@@ -247,14 +242,57 @@ export default function Footer() {
           >
             ⏰
           </motion.div>
-          <p className="text-blue-100 text-base font-medium">
+          <p className="text-blue-100 text-base font-medium mb-2">
             نتطلع لخدمتكم قريباً - اترقبوا الافتتاح الرسمي
           </p>
           <motion.div
             animate={{ width: ["0%", "100%", "0%"] }}
             transition={{ duration: 3, repeat: Infinity }}
-            className="mt-3 h-1 bg-gradient-to-r from-blue-500 via-emerald-500 to-blue-500 rounded-full"
+            className="h-1 bg-gradient-to-r from-blue-500 via-emerald-500 to-blue-500 rounded-full"
           />
+        </motion.div>
+
+        {/* Bottom Footer - Enhanced */}
+        <motion.div
+          variants={containerVariants}
+          initial="initial"
+          whileInView="whileInView"
+          viewport={{ once: true, margin: "0px 0px -100px 0px" }}
+          className="flex flex-col md:flex-row justify-between items-center gap-6 pt-8 border-t border-slate-700/50"
+        >
+          <motion.p
+            variants={itemVariants}
+            className="text-slate-400 text-xs md:text-sm hover:text-slate-300 transition-colors text-center md:text-left"
+          >
+            جميع الحقوق محفوظة © {currentYear}{" "}
+            <span className="text-transparent bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text font-bold">
+              صيدليات دلتا مصر
+            </span>
+            {" | "}تطويرنا لخدمتك الصحية
+          </motion.p>
+          <motion.div variants={itemVariants} className="flex gap-8">
+            <motion.a
+              href="#"
+              whileHover={{ y: -2, color: "#60a5fa" }}
+              className="text-slate-400 hover:text-blue-400 transition-colors text-xs md:text-sm"
+            >
+              سياسة الخصوصية
+            </motion.a>
+            <motion.a
+              href="#"
+              whileHover={{ y: -2, color: "#60a5fa" }}
+              className="text-slate-400 hover:text-blue-400 transition-colors text-xs md:text-sm"
+            >
+              شروط الاستخدام
+            </motion.a>
+            <motion.a
+              href="#"
+              whileHover={{ y: -2, color: "#60a5fa" }}
+              className="text-slate-400 hover:text-blue-400 transition-colors text-xs md:text-sm"
+            >
+              الشروط الطبية
+            </motion.a>
+          </motion.div>
         </motion.div>
       </div>
     </footer>
