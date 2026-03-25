@@ -26,7 +26,7 @@ export default function About() {
   ];
 
   return (
-    <section className="relative w-full py-24 bg-white overflow-hidden">
+    <section className="relative w-full py-24 bg-white overflow-hidden" id="about">
       {/* Decorative background */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-10 translate-x-1/2"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-green-100 rounded-full mix-blend-multiply filter blur-3xl opacity-10 -translate-x-1/2"></div>

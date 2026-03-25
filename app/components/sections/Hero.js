@@ -49,52 +49,45 @@ export default function Hero() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16 md:h-20">
             {/* Logo */}
-            <motion.div
+            <motion.a
+              href="#hero"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="flex items-center space-x-2 cursor-pointer"
             >
-              <div className="w-10 h-10 md:w-12 md:h-12 bg-linear-to-br from-blue-600 to-green-600 rounded-xl flex items-center justify-center shadow-lg">
-                <span className="text-white font-bold text-lg md:text-xl">
-                  💊
-                </span>
-              </div>
-              <div className="hidden sm:block">
-                <p className="font-bold text-slate-900 dark:text-white text-sm md:text-base">
-                  دلتا
-                </p>
-                <p className="text-xs md:text-sm text-slate-600 dark:text-slate-400">
-                  صيدليات
+              <div className="block">
+                <p className="font-bold text-slate-900 dark:text-white text-lg md:text-xl">
+                  صيدليات دلتا
                 </p>
               </div>
-            </motion.div>
+            </motion.a>
 
             {/* Desktop Navigation */}
             <div className="hidden lg:flex items-center space-x-1">
               {navLinks.map((link, index) => (
-                <motion.button
+                <motion.a
                   key={index}
+                  href={link.href}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  onClick={() => scrollToSection(link.href)}
                   className="relative px-4 py-2 text-slate-700 dark:text-slate-300 font-medium text-sm transition-colors hover:text-blue-600 dark:hover:text-blue-400 group"
                 >
                   {link.label}
                   <span className="absolute bottom-0 right-0 w-0 h-0.5 bg-linear-to-r from-blue-600 to-green-600 group-hover:w-full transition-all duration-300"></span>
-                </motion.button>
+                </motion.a>
               ))}
             </div>
 
             {/* CTA Button and Mobile Menu */}
             <div className="flex items-center space-x-4">
-              <motion.button
+              <motion.a
+                href="#contact"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => scrollToSection("#contact")}
                 className="hidden sm:block px-6 py-2 bg-linear-to-r from-blue-600 to-green-600 text-white rounded-lg font-medium text-sm hover:shadow-lg transition-all"
               >
                 اتصل بنا
-              </motion.button>
+              </motion.a>
 
               {/* Mobile Menu Button */}
               <motion.button
@@ -135,22 +128,24 @@ export default function Hero() {
           >
             <div className="px-4 py-4 space-y-3">
               {navLinks.map((link, index) => (
-                <motion.button
+                <motion.a
                   key={index}
+                  href={link.href}
+                  onClick={() => setIsMobileMenuOpen(false)}
                   whileTap={{ scale: 0.95 }}
-                  onClick={() => scrollToSection(link.href)}
                   className="block w-full text-right px-4 py-3 text-slate-700 dark:text-slate-300 font-medium hover:bg-blue-50 dark:hover:bg-slate-800 rounded-lg transition-colors"
                 >
                   {link.label}
-                </motion.button>
+                </motion.a>
               ))}
-              <motion.button
+              <motion.a
+                href="#contact"
+                onClick={() => setIsMobileMenuOpen(false)}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => scrollToSection("#contact")}
-                className="w-full px-4 py-3 bg-linear-to-r from-blue-600 to-green-600 text-white rounded-lg font-medium hover:shadow-lg transition-all"
+                className="block text-center w-full px-4 py-3 bg-linear-to-r from-blue-600 to-green-600 text-white rounded-lg font-medium hover:shadow-lg transition-all"
               >
                 اتصل بنا
-              </motion.button>
+              </motion.a>
             </div>
           </motion.div>
         </div>
@@ -230,13 +225,13 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center"
+            className="flex flex-row gap-4 justify-center"
           >
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => scrollToSection("#contact")}
-              className="relative overflow-hidden group px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-2xl font-bold text-lg shadow-[0_0_40px_-10px_rgba(0,0,0,0.3)] hover:shadow-[0_0_40px_-10px_rgba(59,130,246,0.5)] transition-all duration-300"
+              className="relative overflow-hidden group px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-2xl font-bold text-md shadow-[0_0_40px_-10px_rgba(0,0,0,0.3)] hover:shadow-[0_0_40px_-10px_rgba(59,130,246,0.5)] transition-all duration-300"
             >
               <span className="relative z-10 text-white dark:text-slate-900 transition-colors group-hover:text-white">
                 تواصل معنا
@@ -248,7 +243,7 @@ export default function Hero() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => scrollToSection("#about")}
-              className="px-8 py-4 bg-white/50 dark:bg-slate-800/50 backdrop-blur-md border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 rounded-2xl font-bold text-lg hover:bg-white dark:hover:bg-slate-800 transition-all duration-300"
+              className="px-8 py-4 bg-white/50 dark:bg-slate-800/50 backdrop-blur-md border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 rounded-2xl font-bold text-md hover:bg-white dark:hover:bg-slate-800 transition-all duration-300"
             >
               تابعنا
             </motion.button>

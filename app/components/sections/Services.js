@@ -37,7 +37,7 @@ export default function Services() {
   ];
 
   return (
-    <section className="relative w-full py-24 bg-gradient-to-br from-slate-50 via-white to-blue-50 overflow-hidden">
+    <section className="relative w-full py-24 bg-gradient-to-br from-slate-50 via-white to-blue-50 overflow-hidden" id="services">
       {/* Decorative background elements */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-10 -translate-x-1/2"></div>
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-green-100 rounded-full mix-blend-multiply filter blur-3xl opacity-10 translate-x-1/2"></div>
