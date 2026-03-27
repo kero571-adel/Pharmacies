@@ -1,6 +1,6 @@
-# 🏥 Delta Pharmacy Egypt - Landing Page
+# 🏥 Pharmacy Egypt - Landing Page
 
-A modern, professional, and high-converting landing page for Delta Pharmacy Egypt built with Next.js, React, Tailwind CSS, and Framer Motion.
+A modern, professional, and high-converting landing page for Pharmacy Egypt built with Next.js, React, Tailwind CSS, and Framer Motion.
 
 ## 🎯 Features
 
@@ -64,8 +64,8 @@ const contactMethods = [
     action: "https://wa.me/201234567890?text=...",
   },
   {
-    value: "info@delta-pharmacy.com", // Replace with your email
-    action: "mailto:info@delta-pharmacy.com",
+    value: "info@pharmacy.com", // Replace with your email
+    action: "mailto:info@pharmacy.com",
   },
   // ... more methods
 ];
@@ -263,7 +263,7 @@ Create `.env.local`:
 
 ```
 NEXT_PUBLIC_PHONE=+201234567890
-NEXT_PUBLIC_EMAIL=info@delta-pharmacy.com
+NEXT_PUBLIC_EMAIL=info@pharmacy.com
 NEXT_PUBLIC_WHATSAPP=201234567890
 ```
 
@@ -273,6 +273,6 @@ For customization or feature requests, contact your development team.
 
 ---
 
-**Built with ❤️ for Delta Pharmacy Egypt**
+**Built with ❤️ for Pharmacy Egypt**
 
 **Status**: ✅ Production Ready | **Last Updated**: March 2026

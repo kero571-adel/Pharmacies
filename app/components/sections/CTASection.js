@@ -58,7 +58,7 @@ export default function CTASection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-xl sm:text-2xl text-blue-50 mb-10 max-w-3xl mx-auto leading-relaxed"
           >
-            انضم إلى آلاف العملاء الذين يثقون بصيدليات دلتا مصر لرعايتهم الصحية
+            انضم إلى آلاف العملاء الذين يثقون بصيدليتنا لرعايتهم الصحية
           </motion.p>
 
           {/* CTA Buttons */}

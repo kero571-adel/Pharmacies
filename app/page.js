@@ -13,9 +13,9 @@ import StickyWhatsApp from "@/components/common/StickyWhatsApp";
 
 export async function generateMetadata() {
   return {
-    title: "صيدليات دلتا مصر - رعاية صحية متقدمة في صعيد مصر",
+    title: "صيدليتنا - رعاية صحية متقدمة في صعيد مصر",
     description:
-      "اكتشف خدمات صيدليات دلتا مصر المتميزة. توصيل أدوية سريع 24/7، استشارات صيدلية متخصصة، وخدمة عملاء موثوقة. نقدم رعاية صحية بأعلى معايير الجودة والمصداقية.",
+      "اكتشف خدمات صيدليتنا المتميزة. توصيل أدوية سريع 24/7، استشارات صيدلية متخصصة، وخدمة عملاء موثوقة. نقدم رعاية صحية بأعلى معايير الجودة والمصداقية.",
     keywords: [
       "صيدلية مصر",
       "أدوية موثوقة",
@@ -24,36 +24,36 @@ export async function generateMetadata() {
       "صيدليات صعيد مصر",
       "خدمات صحية",
       "pharmacy egypt",
-      "delta pharmacy",
-      "صيدلية دلتا",
+      "Pharmacy",
+      "صيدليتنا",
       "أدوية أصلية",
       "خدمة توصيل 24 ساعة",
     ],
     alternates: {
-      canonical: "https://deltapharmacy.eg",
+      canonical: "https://pharmacy.eg",
     },
     openGraph: {
-      title: "صيدليات دلتا مصر - رعاية صحية متقدمة",
+      title: "صيدليتنا - رعاية صحية متقدمة",
       description: "خدمات صيدلية متميزة مع توصيل سريع واستشارات متخصصة",
       type: "website",
-      url: "https://deltapharmacy.eg",
-      siteName: "صيدليات دلتا مصر",
+      url: "https://pharmacy.eg",
+      siteName: "صيدليتنا",
       locale: "ar_EG",
       images: [
         {
-          url: "https://deltapharmacy.eg/og-image.jpg",
+          url: "https://pharmacy.eg/og-image.jpg",
           width: 1200,
           height: 630,
-          alt: "صيدليات دلتا مصر",
+          alt: "صيدليتنا",
           type: "image/jpeg",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "صيدليات دلتا مصر",
+      title: "صيدليتنا",
       description: "خدمات صيدلية متميزة في صعيد مصر",
-      images: ["https://deltapharmacy.eg/og-image.jpg"],
+      images: ["https://pharmacy.eg/og-image.jpg"],
     },
     robots: {
       index: true,
@@ -115,8 +115,8 @@ export default function Home() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "صيدليات دلتا مصر",
-    image: "https://deltapharmacy.eg/og-image.jpg",
+    name: "صيدليتنا",
+    image: "https://pharmacy.eg/og-image.jpg",
     description:
       "سلسلة صيدليات متخصصة في توفير أدوية أصلية وخدمات صيدلانية متقدمة",
     address: {
@@ -126,11 +126,11 @@ export default function Home() {
       addressCountry: "EG",
     },
     telephone: "+20-123-456-7890",
-    email: "info@delta-pharmacy.com",
-    url: "https://deltapharmacy.eg",
+    email: "info@pharmacy.com",
+    url: "https://pharmacy.eg",
     sameAs: [
-      "https://www.facebook.com/deltapharmacy",
-      "https://www.instagram.com/deltapharmacy",
+      "https://www.facebook.com/pharmacy",
+      "https://www.instagram.com/pharmacy",
       "https://wa.me/201234567890",
     ],
     priceRange: "$$",
@@ -144,19 +144,19 @@ export default function Home() {
         "@type": "ListItem",
         position: 1,
         name: "الرئيسية",
-        item: "https://deltapharmacy.eg",
+        item: "https://pharmacy.eg",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "الخدمات",
-        item: "https://deltapharmacy.eg/#services",
+        item: "https://pharmacy.eg/#services",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "التواصل",
-        item: "https://deltapharmacy.eg/#contact",
+        item: "https://pharmacy.eg/#contact",
       },
     ],
   };
@@ -164,9 +164,9 @@ export default function Home() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
-    name: "صيدليات دلتا مصر",
+    name: "صيدليتنا",
     description: "خدمات صيدلانية متخصصة مع توصيل سريع وآمن",
-    url: "https://deltapharmacy.eg",
+    url: "https://pharmacy.eg",
     offers: [
       {
         "@type": "Offer",

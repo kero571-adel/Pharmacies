@@ -1,4 +1,4 @@
-# 🚀 Deployment Guide - Delta Pharmacy Egypt
+# 🚀 Deployment Guide - Pharmacy Egypt
 
 ## Quick Deployment Options
 
@@ -16,9 +16,9 @@
    ```bash
    git init
    git add .
-   git commit -m "Initial commit: Delta Pharmacy Egypt landing page"
+   git commit -m "Initial commit: Pharmacy Egypt landing page"
    git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/delta-pharmacy.git
+   git remote add origin https://github.com/YOUR_USERNAME/pharmacy.git
    git push -u origin main
    ```
 
@@ -85,8 +85,8 @@
 3. **Clone and setup**
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/delta-pharmacy.git
-   cd delta-pharmacy
+   git clone https://github.com/YOUR_USERNAME/pharmacy.git
+   cd pharmacy
    npm install
    npm run build
    ```
@@ -95,7 +95,7 @@
 
    ```bash
    npm install -g pm2
-   pm2 start npm --name "delta-pharmacy" -- start
+   pm2 start npm --name "pharmacy" -- start
    pm2 startup
    pm2 save
    ```
@@ -162,20 +162,20 @@ CMD ["npm", "start"]
 **2. Build Docker image**
 
 ```bash
-docker build -t delta-pharmacy:latest .
+docker build -t pharmacy:latest .
 ```
 
 **3. Run container**
 
 ```bash
-docker run -d -p 3000:3000 --name delta-pharmacy delta-pharmacy:latest
+docker run -d -p 3000:3000 --name pharmacy pharmacy:latest
 ```
 
 **4. Deploy to Docker Hub or any container registry**
 
 ```bash
-docker tag delta-pharmacy:latest your-username/delta-pharmacy:latest
-docker push your-username/delta-pharmacy:latest
+docker tag pharmacy:latest your-username/pharmacy:latest
+docker push your-username/pharmacy:latest
 ```
 
 ---
@@ -186,7 +186,7 @@ Create `.env.production` for production environment:
 
 ```
 NEXT_PUBLIC_PHONE=+201001234567
-NEXT_PUBLIC_EMAIL=info@delta-pharmacy.com
+NEXT_PUBLIC_EMAIL=info@pharmacy.com
 NEXT_PUBLIC_WHATSAPP=201001234567
 ```
 
@@ -266,11 +266,11 @@ export async function POST(request) {
 
   try {
     await sgMail.send({
-      to: "info@delta-pharmacy.com",
-      from: "noreply@delta-pharmacy.com",
+      to: "info@pharmacy.com",
+      from: "noreply@pharmacy.com",
       subject: `رسالة جديدة من ${name}`,
       html: `
-        <h2>رسالة جديدة من صيدليات دلتا</h2>
+        <h2>رسالة جديدة من صيدليتنا</h2>
         <p><strong>الاسم:</strong> ${name}</p>
         <p><strong>الهاتف:</strong> ${phone}</p>
         <p><strong>الرسالة:</strong></p>
@@ -410,7 +410,7 @@ git push origin main
 
 ```bash
 # Backup to cloud storage
-tar -czf delta-pharmacy-backup.tar.gz *
+tar -czf pharmacy-backup.tar.gz *
 # Upload to cloud (AWS S3, Google Cloud, etc.)
 ```
 
@@ -445,7 +445,7 @@ tar -czf delta-pharmacy-backup.tar.gz *
 
 | Issue                | Solution                                                              |
 | -------------------- | --------------------------------------------------------------------- |
-| Site not loading     | Check if server is running; restart with `pm2 restart delta-pharmacy` |
+| Site not loading     | Check if server is running; restart with `pm2 restart pharmacy` |
 | Form not sending     | Verify API key; check email service configuration                     |
 | Images not loading   | Check if images are in `/public` folder; verify paths                 |
 | Slow performance     | Enable caching; optimize images; check CDN settings                   |

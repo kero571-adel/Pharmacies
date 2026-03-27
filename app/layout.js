@@ -14,9 +14,9 @@ const almarai = Almarai({
 });
 
 export const metadata = {
-  title: "صيدليات دلتا مصر - رعاية صحية متقدمة | Delta Pharmacy Egypt",
+  title: "صيدليتنا - رعاية صحية متقدمة | Pharmacy Egypt",
   description:
-    "صيدليات دلتا مصر - خدمات صيدلية متميزة في صعيد مصر. توصيل أدوية سريع 24/7، استشارات صيدلية متخصصة، خدمة عملاء موثوقة. نحن نقدم رعاية صحية بأعلى معايير الجودة والمصداقية.",
+    "صيدليتنا - خدمات صيدلية متميزة في صعيد مصر. توصيل أدوية سريع 24/7، استشارات صيدلية متخصصة، خدمة عملاء موثوقة. نحن نقدم رعاية صحية بأعلى معايير الجودة والمصداقية.",
   keywords: [
     "صيدلية",
     "أدوية",
@@ -25,13 +25,13 @@ export const metadata = {
     "استشارات صيدلية",
     "pharmacy",
     "medicines",
-    "Delta Pharmacy",
+    "Pharmacy",
     "خدمات صحية",
-    "دلتا مصر",
+    "صيدليتنا مصر",
   ].join(", "),
-  authors: [{ name: "Delta Pharmacy Egypt", url: "https://deltapharmacy.eg" }],
-  creator: "Delta Pharmacy Egypt",
-  publisher: "Delta Pharmacy Egypt",
+  authors: [{ name: "Pharmacy Egypt", url: "https://pharmacy.eg" }],
+  creator: "Pharmacy Egypt",
+  publisher: "Pharmacy Egypt",
   formatDetection: {
     email: false,
     address: false,
@@ -49,40 +49,40 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://deltapharmacy.eg",
+    canonical: "https://pharmacy.eg",
     languages: {
-      ar: "https://deltapharmacy.eg/ar",
-      en: "https://deltapharmacy.eg/en",
+      ar: "https://pharmacy.eg/ar",
+      en: "https://pharmacy.eg/en",
     },
   },
   openGraph: {
-    title: "صيدليات دلتا مصر - رعاية صحية متقدمة",
+    title: "صيدليتنا - رعاية صحية متقدمة",
     description:
       "خدمات صيدلية متميزة بأعلى معايير الجودة والمصداقية. توصيل سريع، استشارات متخصصة، خدمة عملاء 24/7",
     type: "website",
-    url: "https://deltapharmacy.eg",
-    siteName: "Delta Pharmacy Egypt",
+    url: "https://pharmacy.eg",
+    siteName: "Pharmacy Egypt",
     locale: "ar_EG",
     images: [
       {
-        url: "https://deltapharmacy.eg/og-image.jpg",
+        url: "https://pharmacy.eg/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "صيدليات دلتا مصر",
+        alt: "صيدليتنا",
         type: "image/jpeg",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "صيدليات دلتا مصر - رعاية صحية متقدمة",
+    title: "صيدليتنا - رعاية صحية متقدمة",
     description: "خدمات صيدلية متميزة في صعيد مصر. توصيل سريع 24/7",
-    images: ["https://deltapharmacy.eg/twitter-image.jpg"],
+    images: ["https://pharmacy.eg/twitter-image.jpg"],
   },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "صيدليات دلتا مصر",
+    title: "صيدليتنا",
   },
 };
 
@@ -100,13 +100,13 @@ export default function RootLayout({ children }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "@id": "https://deltapharmacy.eg",
-    name: "صيدليات دلتا مصر",
-    alternateName: "Delta Pharmacy Egypt",
-    image: "https://deltapharmacy.eg/logo.png",
+    "@id": "https://pharmacy.eg",
+    name: "صيدليتنا",
+    alternateName: "Pharmacy Egypt",
+    image: "https://pharmacy.eg/logo.png",
     description: "خدمات صيدلية متميزة في صعيد مصر",
     telephone: "+20123456789",
-    email: "info@deltapharmacy.eg",
+    email: "info@pharmacy.eg",
     address: {
       "@type": "PostalAddress",
       streetAddress: "صعيد مصر",
@@ -133,8 +133,8 @@ export default function RootLayout({ children }) {
       closes: "23:00",
     },
     sameAs: [
-      "https://www.facebook.com/deltapharmacyegypt",
-      "https://www.instagram.com/deltapharmacyegypt",
+      "https://www.facebook.com/pharmacyegypt",
+      "https://www.instagram.com/pharmacyegypt",
       "https://www.whatsapp.com",
     ],
     areaServed: {
@@ -164,7 +164,7 @@ export default function RootLayout({ children }) {
           name="apple-mobile-web-app-status-bar-style"
           content="black-translucent"
         />
-        <meta name="apple-mobile-web-app-title" content="Delta Pharmacy" />
+        <meta name="apple-mobile-web-app-title" content="Pharmacy" />
         <meta name="mobile-web-app-capable" content="yes" />
 
         {/* Preconnect to external resources */}
@@ -181,10 +181,10 @@ export default function RootLayout({ children }) {
         <link rel="manifest" href="/manifest.json" />
 
         {/* Canonical URL */}
-        <link rel="canonical" href="https://deltapharmacy.eg" />
+        <link rel="canonical" href="https://pharmacy.eg" />
 
         {/* Prefetch DNS for performance */}
-        <link rel="dns-prefetch" href="//deltapharmacy.eg" />
+        <link rel="dns-prefetch" href="//pharmacy.eg" />
 
         {/* JSON-LD Structured Data */}
         <script

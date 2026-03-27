@@ -52,7 +52,7 @@ export default function WhyChooseUs() {
             </span>
           </div>
           <h2 className="text-5xl sm:text-6xl font-black text-slate-900 mb-6 leading-tight">
-            لماذا تختار صيدليات دلتا؟
+            لماذا تختار صيدليتنا؟
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
             نحن نوفر لك كل ما تحتاجه بأعلى مستويات الثقة والجودة والمصداقية

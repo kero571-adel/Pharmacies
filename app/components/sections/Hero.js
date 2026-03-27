@@ -57,7 +57,7 @@ export default function Hero() {
             >
               <div className="block">
                 <p className="font-bold text-slate-900 dark:text-white text-lg md:text-xl">
-                  صيدليات دلتا
+                  صيدليتنا
                 </p>
               </div>
             </motion.a>
@@ -202,7 +202,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-4xl sm:text-6xl md:text-7xl font-black text-slate-900 dark:text-white leading-tight mb-6"
           >
-            صيدليات دلتا مصر
+            صيدليتنا
             <br />
             <span className="bg-linear-to-r from-blue-600 via-teal-500 to-green-600 bg-clip-text text-transparent text-3xl sm:text-5xl md:text-6xl mt-4 inline-block p-2">
               رعاية صحية أقرب لك… وثقة من أول يوم
@@ -216,8 +216,8 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-lg sm:text-xl text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed"
           >
-            نستعد لإطلاق مجموعة صيدليات دلتا مصر في صعيد مصر، لنقدم لك تجربة
-            صيدلانية مختلفة تجمع بين السرعة والثقة وخدمة تهتم بتفاصيلك اليومية.
+            نستعد لإطلاق مجموعة صيدليتنا في صعيد مصر، لنقدم لك تجربة صيدلانية
+            مختلفة تجمع بين السرعة والثقة وخدمة تهتم بتفاصيلك اليومية.
           </motion.p>
 
           {/* CTA Buttons */}

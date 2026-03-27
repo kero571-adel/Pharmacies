@@ -1,4 +1,4 @@
-# ⚡ Quick Configuration Guide - Delta Pharmacy Egypt
+# ⚡ Quick Configuration Guide - Pharmacy Egypt
 
 ## 🎯 5-Minute Setup Checklist
 
@@ -69,8 +69,8 @@ const contactMethods = [
 {
   icon: '📧',
   title: 'البريد الإلكتروني',
-  value: 'your-email@delta-pharmacy.com',  // ← Change this
-  action: 'mailto:your-email@delta-pharmacy.com',  // ← Change this
+  value: 'your-email@pharmacy.com',  // ← Change this
+  action: 'mailto:your-email@pharmacy.com',  // ← Change this
   label: 'أرسل لنا بريد'
 },
 ```
@@ -80,7 +80,7 @@ const contactMethods = [
 ```javascript
 // Line 75: Update footer email
 <p className="flex items-center justify-end gap-2">
-  <span>your-email@delta-pharmacy.com</span> // ← Change this
+  <span>your-email@pharmacy.com</span> // ← Change this
   <span>📧</span>
 </p>
 ```
@@ -97,7 +97,7 @@ const socialLinks = [
   {
     icon: "📘",
     name: "Facebook",
-    url: "https://facebook.com/delta-pharmacy-egypt", // ← Change this
+    url: "https://facebook.com/pharmacy-egypt", // ← Change this
     color: "hover:text-blue-600",
   },
   {
@@ -152,7 +152,7 @@ const socialLinks = [
 
 ```javascript
 // Line 63: Main headline
-صيدليات دلتا مصر
+صيدليتنا
 رعاية صحية أقرب لك
 
 // Line 72: Subheadline
@@ -220,8 +220,8 @@ colors: {
 
 ```javascript
 export const metadata = {
-  title: "صيدليات دلتا مصر - رعاية صحية أقرب لك", // ← Page title
-  description: "صيدليات دلتا مصر - خدمات صيدلية متميزة...", // ← Meta description
+  title: "صيدليتنا - رعاية صحية أقرب لك", // ← Page title
+  description: "صيدليتنا - خدمات صيدلية متميزة...", // ← Meta description
   keywords: "صيدلية، أدوية، صعيد مصر...", // ← Keywords
 };
 ```

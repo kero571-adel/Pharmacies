@@ -38,7 +38,7 @@ export default function Footer() {
 
   const contactInfo = [
     { icon: "📞", label: "+20 123 456 7890", type: "phone" },
-    { icon: "📧", label: "info@delta-pharmacy.com", type: "email" },
+    { icon: "📧", label: "info@pharmacy.com", type: "email" },
     { icon: "📍", label: "صعيد مصر - قريباً", type: "location" },
   ];
 
@@ -103,7 +103,7 @@ export default function Footer() {
                 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-blue-400 via-emerald-400 to-blue-400 bg-clip-text text-transparent mb-3"
                 whileHover={{ scale: 1.05 }}
               >
-                صيدليات دلتا
+                صيدليتنا
               </motion.h3>
               <p className="text-slate-400 text-sm leading-relaxed">
                 رعاية صحية أقرب لك في صعيد مصر. نقدم أدوية أصلية وخدمات صيدلانية
@@ -266,7 +266,7 @@ export default function Footer() {
           >
             جميع الحقوق محفوظة © {currentYear}{" "}
             <span className="text-transparent bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text font-bold">
-              صيدليات دلتا مصر
+              صيدليتنا
             </span>
             {" | "}تطويرنا لخدمتك الصحية
           </motion.p>

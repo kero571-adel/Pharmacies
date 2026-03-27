@@ -23,8 +23,8 @@ export default function Contact() {
     {
       icon: "📧",
       title: "البريد الإلكتروني",
-      value: "info@delta-pharmacy.com",
-      action: "mailto:info@delta-pharmacy.com",
+      value: "info@pharmacy.com",
+      action: "mailto:info@pharmacy.com",
       label: "أرسل لنا بريد",
     },
     {
