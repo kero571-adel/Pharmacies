@@ -196,7 +196,7 @@ export default function Hero() {
           </motion.div>
 
           {/* Headline */}
-          <motion.h1
+          <motion.h2
             initial={{ opacity: 0, y: 30, filter: "blur(10px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             transition={{ duration: 0.8, delay: 0.2 }}
@@ -207,7 +207,7 @@ export default function Hero() {
             <span className="bg-linear-to-r from-blue-600 via-teal-500 to-green-600 bg-clip-text text-transparent text-3xl sm:text-5xl md:text-6xl mt-4 inline-block p-2">
               رعاية صحية أقرب لك… وثقة من أول يوم
             </span>
-          </motion.h1>
+          </motion.h2>
 
           {/* Subheadline */}
           <motion.p
@@ -261,7 +261,7 @@ export default function Hero() {
             x: { duration: 1, delay: 0.8 },
             y: { duration: 6, repeat: Infinity, ease: "easeInOut", delay: 1 },
           }}
-          className="absolute hidden lg:flex top-32 left-10 xl:left-32 w-48 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
+          className="absolute hidden md:flex top-32 left-10 xl:left-32 w-48 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
         >
           <div className="w-12 h-12 bg-blue-100 dark:bg-blue-900/50 rounded-full flex items-center justify-center mb-3">
             <span className="text-2xl">💊</span>
@@ -283,7 +283,7 @@ export default function Hero() {
             x: { duration: 1, delay: 1 },
             y: { duration: 7, repeat: Infinity, ease: "easeInOut", delay: 1.5 },
           }}
-          className="absolute hidden lg:flex top-40 right-10 xl:right-32 w-48 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
+          className="absolute hidden md:flex top-40 right-10 xl:right-32 w-48 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
         >
           <div className="w-12 h-12 bg-green-100 dark:bg-green-900/50 rounded-full flex items-center justify-center mb-3">
             <span className="text-2xl">🚚</span>
@@ -305,7 +305,7 @@ export default function Hero() {
             x: { duration: 1, delay: 1.2 },
             y: { duration: 5, repeat: Infinity, ease: "easeInOut", delay: 2 },
           }}
-          className="absolute hidden md:flex bottom-32 left-8 xl:left-24 w-52 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
+          className="absolute hidden lg:flex bottom-32 left-8 xl:left-24 w-52 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
         >
           <div className="w-12 h-12 bg-purple-100 dark:bg-purple-900/50 rounded-full flex items-center justify-center mb-3">
             <span className="text-2xl">👨‍⚕️</span>
@@ -327,7 +327,7 @@ export default function Hero() {
             x: { duration: 1, delay: 1.4 },
             y: { duration: 8, repeat: Infinity, ease: "easeInOut", delay: 0.5 },
           }}
-          className="absolute hidden md:flex bottom-40 right-8 xl:right-24 w-44 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
+          className="absolute hidden lg:flex bottom-40 right-8 xl:right-24 w-44 h-auto flex-col items-center p-4 bg-white/80 dark:bg-slate-800/80 backdrop-blur-xl rounded-2xl border border-white/20 dark:border-slate-700/50 shadow-2xl z-10"
         >
           <div className="text-3xl mb-2">⭐</div>
           <div className="flex gap-1 mb-1">
